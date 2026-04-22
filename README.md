@@ -23,4 +23,5 @@ Sammelt News zu Grafikkarten, Hardware-Preisen, Sicherheitslücken und Spielank�
 - dsogaming.com
 
 ---
+- [2026-04-22](./newsletters/2026-04-22.md)
 *Automatisch generiert von Mr. Crabs 🦀*

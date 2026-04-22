@@ -17,7 +17,7 @@ else
 fi
 
 # Remote URL mit Token setzen
-git remote set-url origin "https://Damagevindi:${GITHUB_TOKEN}@github.com/Damagevindi/daily-it-newsletter.git"
+git remote set-url origin "https://oauth2:${GITHUB_TOKEN}@github.com/Damagevindi/daily-it-newsletter.git"
 
 # Änderungen commiten
 TODAY=$(date +%Y-%m-%d)
